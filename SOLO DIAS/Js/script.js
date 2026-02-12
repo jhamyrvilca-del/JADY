@@ -70,7 +70,7 @@ function getURLParam(name) {
 function showDedicationText() { //seguidores
   let text = getURLParam('text');
   if (!text) {
-    text = `Para el amor de mi vida:\n\nCada vez que te veia, sientia que el mundo se detenia un instante; tu sonrisa iluminaba mis días, tus risas hacian que mi ser se sienta tan aliviado? nose pero me sentia bien y tu presencia hacia que todo parezca más mágico, eres esa coincidencia perfecta que no sabía que estaba esperando, y solo quiero seguir descubriendo todas las historias que hay en ti, no me aburriria nunca de esto y si tu corazón fuera un libro, leería cada página para soñar contigo. Eres la casualidad más hermosa que la vida me ha regalado y no me arrepiento de saber que existes.`;  } else {
+    text = `SONRIA A LAS DIFICULTADES:\n\nCada vez que te veia, sientia que el mundo se detenia un instante; tu sonrisa iluminaba mis días, tus risas hacian que mi ser se sienta tan aliviado? nose pero me sentia bien y tu presencia hacia que todo parezca más mágico, eres esa coincidencia perfecta que no sabía que estaba esperando, y solo quiero seguir descubriendo todas las historias que hay en ti, no me aburriria nunca de esto y si tu corazón fuera un libro, leería cada página para soñar contigo. Eres la casualidad más hermosa que la vida me ha regalado y no me arrepiento de saber que existes.`;  } else {
     text = decodeURIComponent(text).replace(/\\n/g, '\n');
   }
   const container = document.getElementById('dedication-text');
@@ -146,7 +146,7 @@ function showCountdown() {
   const container = document.getElementById('countdown');
   let startParam = getURLParam('start');
   let eventParam = getURLParam('event');
-  let startDate = startParam ? new Date(startParam + 'T00:00:00') : new Date('2023-12-05T00:00:00'); 
+  let startDate = startParam ? new Date(startParam + 'T00:00:00') : new Date('2024-12-05T00:00:00'); 
   let eventDate = eventParam ? new Date(eventParam + 'T00:00:00') : new Date('2026-02-11T00:00:00');
 
   function update() {
